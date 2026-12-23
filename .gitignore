@@ -1,0 +1,19 @@
+# Maven build output
+/target/
+
+# IntelliJ IDEA
+/.idea/
+*.iml
+
+# Runtime data: may contain LDAP-derived identifiers and player scores
+/data/*
+!/data/.gitkeep
+
+# UPM/ETSISI course-provided binaries: do not publish without permission
+/libs/*.jar
+
+# Logs and temporary files
+*.log
+*.tmp
+.DS_Store
+Thumbs.db
